@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.xlsx
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.docx
+03_Scripts_Python/
+01_Données_brutes/
+02_Données_néttoyés/
+04_Graphiques/
+05_Documents_Projet/
+06_Resultats_ML/
